@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kolleksiya - Planet Jalüz</title>
+    <meta name="description"
+        content="Planet Jalüz - Kolleksiyamızdakı ən müasir jalüz və pərdə modelləri ilə tanış olun.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+
+
+    <!-- Navigation -->
+    <header class="navbar" id="navbar">
+        <div class="navbar-inner">
+            <div class="nav-left">
+                <a href="index.html" class="logo" id="logo">
+                    <span class="logo-text">PLANET JALÜZ</span>
+                </a>
+            </div>
+
+            <nav class="nav-center">
+                <div class="nav-item dropdown" id="shop-dropdown">
+                    <a href="collection.html" class="nav-link">MƏHSULLAR
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg>
+                    </a>
+                    <div class="dropdown-menu" id="shop-dropdown-menu">
+                        <a href="collection.html" class="dropdown-link">Zebra Jalüzlər</a>
+                        <a href="collection.html" class="dropdown-link">Roller Jalüzlər</a>
+                        <a href="collection.html" class="dropdown-link">Şaquli Jalüzlər</a>
+                        <a href="collection.html" class="dropdown-link">Bütün Jalüzlər</a>
+                    </div>
+                </div>
+                <a href="https://wa.link/l3ijtm" class="nav-link">ƏLAQƏ</a>
+            </nav>
+
+            <div class="nav-right">
+            </div>
+        </div>
+
+        <!-- Mobile Menu Button -->
+        <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </header>
+
+    <!-- Page Header -->
+    <section class="section-heading" style="padding-top: 100px;">
+        <div class="container">
+            <h1 class="section-title-large">Kolleksiyamız</h1>
+            <p class="section-subtitle">Eviniz və ofisiniz üçün ən zövqlü seçimləri burada tapacaqsınız.</p>
+        </div>
+    </section>
+
+    <!-- Filtering Section -->
+    <section class="filters-section">
+        <div class="container">
+            <div class="filter-container">
+                <button class="filter-btn active" data-filter="all">Bütün</button>
+                <button class="filter-btn" data-filter="jaluz">Jalüzlər</button>
+                <button class="filter-btn" data-filter="perde">Pərdələr</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Grid -->
+    <section class="products-grid collection-grid">
+        <div class="container">
+            <div class="products-row">
+                <!-- Jaluz 1 -->
+                <div class="product-card product-item" data-category="jaluz">
+                    <div class="product-image">
+                        <a href="https://wa.link/1grxhc">
+                            <img src="zebra_jaluz.png" alt="Zebra Jalüz">
+                        </a>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Zebra Jalüz - Modern</h3>
+                        <div class="product-price">
+                            <span class="price-current">25 AZN</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Perde 1 -->
+                <div class="product-card product-item" data-category="perde">
+                    <div class="product-image">
+                        <a href="https://wa.link/1grxhc">
+                            <img src="tul_dikey.png" alt="Tül Dikey">
+                        </a>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Tül Dikey Pərdə</h3>
+                        <div class="product-price">
+                            <span class="price-current">42 AZN</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Jaluz 2 -->
+                <div class="product-card product-item" data-category="jaluz">
+                    <div class="product-image">
+                        <a href="https://wa.link/1grxhc">
+                            <img src="stor.png" alt="Stor Jalüz">
+                        </a>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Stor Jalüz - Ofis</h3>
+                        <div class="product-price">
+                            <span class="price-current">25 AZN</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Perde 2 -->
+                <div class="product-card product-item" data-category="perde">
+                    <div class="product-image">
+                        <a href="https://wa.link/1grxhc">
+                            <img src="https://images.unsplash.com/photo-1516455590571-18256e5bb9ff?w=800&q=80" alt="Eleqant Pərdə">
+                        </a>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Eleqant Salon Pərdəsi</h3>
+                        <div class="product-price">
+                            <span class="price-current">65 AZN</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Jaluz 3 -->
+                <div class="product-card product-item" data-category="jaluz">
+                    <div class="product-image">
+                        <a href="https://wa.link/1grxhc">
+                            <img src="taxta_jaluz_v2.png" alt="Taxta Jalüz">
+                        </a>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Taxta Jalüz</h3>
+                        <div class="product-price">
+                            <span class="price-current">140 AZN</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Perde 3 -->
+                <div class="product-card product-item" data-category="perde">
+                    <div class="product-image">
+                        <a href="https://wa.link/1grxhc">
+                            <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?w=800&q=80" alt="Mətbəx Pərdəsi">
+                        </a>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Modern Mətbəx Pərdəsi</h3>
+                        <div class="product-price">
+                            <span class="price-current">35 AZN</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Jaluz 4 -->
+                <div class="product-card product-item" data-category="jaluz">
+                    <div class="product-image">
+                        <a href="https://wa.link/1grxhc">
+                            <img src="plicell.jpg" alt="Plicell Jalüz">
+                        </a>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Plicell Jalüz Sistemi</h3>
+                        <div class="product-price">
+                            <span class="price-current">35 AZN</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Perde 4 -->
+                <div class="product-card product-item" data-category="perde">
+                    <div class="product-image">
+                        <a href="https://wa.link/1grxhc">
+                            <img src="https://images.unsplash.com/photo-1620332372374-f108c53d2e03?w=800&q=80" alt="Yataq Otağı Pərdəsi">
+                        </a>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Yataq Otağı Pərdəsi</h3>
+                        <div class="product-price">
+                            <span class="price-current">48 AZN</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Jaluz 5 -->
+                <div class="product-card product-item" data-category="jaluz">
+                    <div class="product-image">
+                        <a href="https://wa.link/1grxhc">
+                            <img src="taxta_jaluz_v2.png" alt="Taxta Jalüz">
+                        </a>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Taxta Jalüz</h3>
+                        <div class="product-price">
+                            <span class="price-current">140 AZN</span>
+                        </div>
+                    </div>
+                </div>
+                
+                 <!-- Jaluz 6 -->
+                 <div class="product-card product-item" data-category="jaluz">
+                    <div class="product-image">
+                        <a href="https://wa.link/1grxhc">
+                            <img src="ikili_sistem.png" alt="İkili Sistem">
+                        </a>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">İkili Sistem</h3>
+                        <div class="product-price">
+                            <span class="price-current">40 AZN</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Instagram Section -->
+    <section class="instagram-section" id="instagram-section">
+        <div class="instagram-header">
+            <div class="instagram-logo">
+                <span class="logo-text">PLANET JALÜZ</span>
+            </div>
+            <div class="instagram-links">
+                <a href="https://www.facebook.com/profile.php?id=100092572502078&ref=NONE_xav_ig_profile_page_web#"
+                    class="instagram-link-btn">FACEBOOK</a>
+                <a href="https://www.instagram.com/jaluz_perde_sof/" class="instagram-link-btn">INSTAGRAM</a>
+            </div>
+        </div>
+        <div class="instagram-grid">
+            <div class="instagram-item"><img src="insta-1.jpg" alt="Müasir Jalüz" loading="lazy"></div>
+            <div class="instagram-item"><img src="insta-2.jpg" alt="Eleqant Pərdə" loading="lazy"></div>
+            <div class="instagram-item"><img src="insta-3.jpg" alt="Zebra Jalüz" loading="lazy"></div>
+            <div class="instagram-item"><img src="insta-4.jpg" alt="Ofis Jalüz" loading="lazy"></div>
+            <div class="instagram-item"><img src="insta-5.jpg" alt="Luxury Curtains" loading="lazy"></div>
+            <div class="instagram-item"><img src="taxta_jaluz_v2.png" alt="Modern Blinds" loading="lazy"></div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+
+    <footer class="footer" id="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col footer-about">
+                    <h4 class="footer-heading">MƏLUMAT</h4>
+                    <p class="footer-text">Planet Jalüz - Eviniz və ofisiniz üçün ən müasir pərdə və jalüz sistemləri.
+                    Biz hər bir müştərimizə fərdi yanaşır və tam keyfiyyət təminatı veririk.</p>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-heading">KATALOQ</h4>
+                    <ul class="footer-links">
+                        <li><a href="collection.html">Zebra Jalüzlər</a></li>
+                        <li><a href="collection.html">Roller Jalüzlər</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-heading">KEÇİDLƏR</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Ana Səhifə</a></li>
+                        <li><a href="collection.html">Mağaza</a></li>
+                        <li><a href="https://wa.link/l3ijtm">Əlaqə</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <div class="footer-bottom-inner">
+                    <p class="footer-copyright">© PLANET JALÜZ | Bütün hüquqlar qorunur.</p>
+                    <div class="footer-bottom-right">
+                        Developed by <a href="https://mysitesolutions.app/">Mysite</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
